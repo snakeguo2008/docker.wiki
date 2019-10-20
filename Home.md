@@ -3,6 +3,9 @@ Welcome to the docker wiki!
 #docker使用过程中遇到的问题
 
 ##1、当业务机器上的所有docker服务都往stdin 和stderr写入日志时，往往会导致磁盘爆满（如有必要，应挂载足够大的磁盘空间）
+```
+#11
+```
 
 解决方案:
   step1:
